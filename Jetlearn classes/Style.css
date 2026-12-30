@@ -1,0 +1,22 @@
+body{
+    background-color:aqua;
+    color:aliceblue;
+    text-align:center;
+}
+header{
+    border-color: black;
+    border:solid;
+    background-color:blueviolet;
+    text-align:center;
+}
+main{
+    text-align:center;
+     color:bisque;
+     border-color:aliceblue
+     
+}
+img{
+    width:200px;
+    height:200px;
+    border:solid;
+}
